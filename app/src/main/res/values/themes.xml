@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Base.Theme.App_Buku_Algi_Fardan" parent="Theme.Material3.DayNight">
+        <!-- Tambahkan baris ini untuk mengubah ikon titik tiga -->
+        <item name="actionOverflowButtonStyle">@style/MyCustomOverflow</item>
+    </style>
+
+    <!-- Style kustom untuk tombol menu -->
+    <style name="MyCustomOverflow" parent="Widget.AppCompat.ActionButton.Overflow">
+        <!-- Ganti @drawable/my_profile_photo dengan nama file foto Anda -->
+        <item name="android:src">@drawable/my_profile_photo</item>
+    </style>
+
+    <style name="Theme.App_Buku_Algi_Fardan" parent="Base.Theme.App_Buku_Algi_Fardan" />
+</resources>
